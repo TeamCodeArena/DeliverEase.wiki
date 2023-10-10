@@ -1,5 +1,9 @@
 <!-- Wiki start -->
-# Welcome to the DeliverEase Wiki!
+<p align="center">
+  <img width="128" src="https://github.com/TeamCodeArena/DeliverEase/blob/main/img/LogoDeliverEase.png">
+  <h1 align="center">DeliverEase</h1>
+  <h3 align="center">Welcome to the DeliverEase wiki</h3>
+</p>
 
 <img align="right" width="200" src="https://gcdnb.pbrd.co/images/UkjcafJdZxhy.png"></a>
 
